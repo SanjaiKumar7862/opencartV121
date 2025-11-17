@@ -26,7 +26,7 @@ public class BaseClass {
 public static WebDriver driver;
 public Logger logger;       //Log4j
 	
-public Properties pt;       //Properties
+public Properties pt;       //Properties class
 
 	@BeforeClass(groups= {"Sanity", "Regression", "Master", "Datadriven"})
 	
